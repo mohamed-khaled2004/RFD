@@ -1,0 +1,249 @@
+.map-container {
+  width: 100%;
+  background: #fff;
+  padding: 2rem;
+  font-family: 'Arial', sans-serif;
+}
+
+.map-content {
+  display: flex;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* قسم الخريطة */
+.map-section {
+  flex: 1;
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.location-header {
+  margin-bottom: 1.5rem;
+}
+
+.location-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.location-address {
+  color: #718096;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.rating-section {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.rating-stars {
+  color: #fbbf24;
+  font-size: 1.2rem;
+}
+
+.rating-text {
+  font-weight: bold;
+  color: #2d3748;
+}
+
+.reviews-count {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.map-action {
+  margin-bottom: 2rem;
+}
+
+.view-map-btn {
+  background: #1f3bc9;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.view-map-btn:hover {
+  background: #233bb3;
+}
+
+.map-areas {
+  margin-bottom: 2rem;
+}
+
+.area-group {
+  margin-bottom: 1.5rem;
+}
+
+.area-subtitle {
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.area-item {
+  color: #4a5568;
+  padding: 0.25rem 0;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.area-item:hover {
+  color: #ca8d6d;
+}
+
+.map-footer {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+.map-data,
+.map-terms,
+.map-report {
+  cursor: pointer;
+}
+
+.map-terms:hover,
+.map-report:hover {
+  color: #ca8d6d;
+  text-decoration: underline;
+}
+
+/* قسم معلومات الاتصال */
+.contact-section {
+  flex: 0 0 400px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.contact-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.contact-description {
+  color: #718096;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.office-locations {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.office-card {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #ca8d6d;
+}
+
+.office-city {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 0.75rem;
+}
+
+.office-address {
+  color: #4a5568;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.office-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-email,
+.contact-phone {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.contact-email:hover {
+  color: #ca8d6d;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* تنسيقات للشاشات الصغيرة */
+@media (max-width: 768px) {
+  .map-content {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .contact-section {
+    flex: 1;
+  }
+
+  .map-section,
+  .contact-section {
+    padding: 1.5rem;
+  }
+
+  .location-title {
+    font-size: 1.5rem;
+  }
+
+  .map-footer {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-container {
+    padding: 1rem;
+  }
+
+  .rating-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .office-locations {
+    gap: 1.5rem;
+  }
+
+  .office-card {
+    padding: 1rem;
+  }
+}
